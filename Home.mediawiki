@@ -1,0 +1,101 @@
+=Project Team Members=
+
+*'''Alden Yue''' - ECE <br> 
+
+*'''Alexi Morretti ''' - MAE <br>
+
+*'''Victor Dabier''' - UPS (MAE) <br>
+
+=Donkey Autonomous Laps=
+{{#widget:YouTube|id=ZR26M5cjA0k}}
+
+=Python OpenCV Autonomous Laps=
+{{#widget:YouTube|id=J2YAsO08PNM}}
+
+
+
+=Project Overview=
+Our project is an emotional support robot. 
+The robot runs on a Jetson Nano and uses an OAK-D Lite Camera to detect people faces, read their emotion, and determines the distance from the face.
+With OpenCV and the distance measurement, the robot can drive to a detected sad person and perform its therapy routine. 
+
+
+== Implementation ==
+
+===Software and Hardware List===
+The following are needed to complete this project.
+*Jetson Nano
+*32GB MicroSD card
+*Camera
+*ROS2
+*OpenCV <br>
+
+===Source code===
+The source code of the project can be found here: https://gitlab.com/ece148/ECE148
+
+===Steps Overview===
+*Jetson Nano setup
+*Set up ROS2 environment or pull docker image: djnighti/ucsd_robocar 
+*Clone git repo https://gitlab.com/ece148/ECE148
+
+===Results===
+In the end our team achieved to have two cars running, adding throttle when detecting red. As seen in the demonstrations, having equal throttle makes it harder for the cars to stay in separate lanes. This is due to the camera view, not having a wide enough range to detect the yellow lane detection when driving in a separate lane. 
+
+The detection of red was first done by HSV values and OpenCV. Later it was done by using machine learning.
+
+====Gantt chart====
+[[File:Gantt07.png|800x1000px]]
+
+===Demonstrations===
+
+====Two cars with different throttle====
+{{#widget:YouTube|id=iBr_c7t-osA}}
+
+====Two cars with same throttle====
+{{#widget:YouTube|id=gIURYJyThPY}}
+
+====Red color detection with machine learning====
+{{#widget:YouTube|id=bxGRqCNJphM}}
+
+====Autonomously driving with SLAM algorithm====
+{{#widget:YouTube|id=uRmrPQI6iT4}}
+
+===Challenges===
+{| class="wikitable"
+|-
+! Challenge
+! Solution
+|-
+| Use AprilTag to detect car 
+| Switched to detecting red instead
+|-
+|-
+| Calibrate cars to drive in separate lanes
+| Shifted camera, or change of camera
+|-
+| Throttle not working while steering working
+| Charge battery
+|-
+| Lightning errors when detecting red with HSV color detection
+| Detecting red with machine learning
+|-
+| Lightning errors with lane detection
+| SLAM algorithm (still in process)
+|}
+
+===Potential Improvement===
+* Use SLAM for autonomous driving instead of lane detection 
+* Change camera to have wider view / Buy new camera
+* Make new camera mount to easily change the camera angle and view
+* Make alternating procedure even smoother. For example by adding the time the throttle is increased after detecting red
+
+== Presentations ==
+[https://docs.google.com/presentation/d/1EkgtFs-FNyzEfarSJcummAluH30jZ4wbm4ckeikLcYE/edit?usp=sharing Final Project Proposal and Progress Reports] <br />
+[https://docs.google.com/presentation/d/1usfxWdM53N0NMDoix_1Y74fKl12m3J9-bZNlBl0dWzA/edit?usp=sharing Final Presentation]
+
+==Reference==
+We would like to give special thanks to:
+*''Professor Jack Silberman'' 
+*''TA Tanmay Gujar''
+*''TA Kishore Nukala''
+*''ECE Makerspace''
