@@ -1,39 +1,21 @@
 =Project Team Members=
 
-*'''David Hee''' - ECE <br> 
-
-*'''Nhat Tang''' - MAE <br>
-
-*'''Guro Drange Veglo''' - UPS <br>
-
-=ROS2 OpenCV Autonomous Laps=
-===Indoor===
-{{#widget:YouTube|id=1dfX0tHRQzY}}
-===Outdoor===
-{{#widget:YouTube|id=mTXjY8BoNHQ}}
-
+*'''Alden Yue''' - ECE <br> 
+*'''Alexi Morretti ''' - MAE <br>
+*'''Victor Dabier''' - UPS (MAE) <br>
 =Donkey Autonomous Laps=
-{{#widget:YouTube|id=rOeyW1l3EVI}}
+{{#widget:YouTube|id=ZR26M5cjA0k}}
+
+=Python OpenCV Autonomous Laps=
+{{#widget:YouTube|id=J2YAsO08PNM}}
+
+
 
 =Project Overview=
-This project develops an autonomous car that adds throttle when detecting red. The purpose of this project was to have two cars take turns leading the other car. The car in the back will have to detect that there is a car in front of it and try to overtake it. This process will keep repeating until stopped. Essentially, it will be something like the CES IAC head to head competition.This project has not been done before as the CES IAC head to head competition is rather new, so we will be the first to implement this sort of process.
-The system is implemented on our autonomously-driven car using a Jetson Nano and a camera.
+Our project is an emotional support robot. 
+The robot runs on a Jetson Nano and uses an OAK-D Lite Camera to detect people faces, read their emotion, and determines the distance from the face.
+With OpenCV and the distance measurement, the robot can drive to a detected sad person and perform its therapy routine. 
 
-
-==Main Components==
-
-=== Physical Setup===
-
-====Car 1====
-[[File:New.png|300px]]
-[[File:Car1 07.jpg|300px]]
-
-====Car 2====
-[[File:Car2 07.jpg|300px]]
-[[File:Car2mount07.jpg|300px]]
-
-=== Schematic===
-[[File:Scem07.png|400x600px]]
 
 == Implementation ==
 
@@ -44,7 +26,6 @@ The following are needed to complete this project.
 *Camera
 *ROS2
 *OpenCV <br>
-
 ===Source code===
 The source code of the project can be found here: https://gitlab.com/ece148/ECE148
 
@@ -52,7 +33,6 @@ The source code of the project can be found here: https://gitlab.com/ece148/ECE1
 *Jetson Nano setup
 *Set up ROS2 environment or pull docker image: djnighti/ucsd_robocar 
 *Clone git repo https://gitlab.com/ece148/ECE148
-
 ===Results===
 In the end our team achieved to have two cars running, adding throttle when detecting red. As seen in the demonstrations, having equal throttle makes it harder for the cars to stay in separate lanes. This is due to the camera view, not having a wide enough range to detect the yellow lane detection when driving in a separate lane. 
 
@@ -103,18 +83,13 @@ The detection of red was first done by HSV values and OpenCV. Later it was done 
 * Change camera to have wider view / Buy new camera
 * Make new camera mount to easily change the camera angle and view
 * Make alternating procedure even smoother. For example by adding the time the throttle is increased after detecting red
-
-== Weekly Presentations ==
-[https://docs.google.com/presentation/d/11yFzR_vfLLSFU3bGx511uUcCHpf_0DQgKXYrNuK1_VU/edit?usp=sharing Final Project Proposal] <br />
-[https://docs.google.com/presentation/d/18lvJkVapb3HL0wL1z9Yj6-6JcaFfvAHOVXP2xeEHaWA/edit?usp=sharing Progress Week 7] <br />
-[https://docs.google.com/presentation/d/11yFzR_vfLLSFU3bGx511uUcCHpf_0DQgKXYrNuK1_VU/edit?usp=sharing Progress Week 8] <br />
-[https://docs.google.com/presentation/d/132aWQFYOCQwsjDBU7TO7sam7nRpx9yfi-IFf1NLIQoE/edit?usp=sharing Progress Week 9] <br />
-[https://docs.google.com/presentation/d/1V3xsCXydFP2jsXyW7r4MkoieHgRLLCE4ucCBuArePjM/edit?usp=sharing Progress Week 10] <br />
-[https://docs.google.com/presentation/d/1AbAV0rw7aJLFljfpjuM2spjnFkh60DFm2KO9FvavBek/edit?usp=sharing Final Presentation]
+== Presentations ==
+[https://docs.google.com/presentation/d/1EkgtFs-FNyzEfarSJcummAluH30jZ4wbm4ckeikLcYE/edit?usp=sharing Final Project Proposal and Progress Reports] <br />
+[https://docs.google.com/presentation/d/1usfxWdM53N0NMDoix_1Y74fKl12m3J9-bZNlBl0dWzA/edit?usp=sharing Final Presentation]
 
 ==Reference==
 We would like to give special thanks to:
 *''Professor Jack Silberman'' 
-*''TA Dominic Nightingale''
-*''TA Ivan Ferrier''
+*''TA Tanmay Gujar''
+*''TA Kishore Nukala''
 *''ECE Makerspace''
